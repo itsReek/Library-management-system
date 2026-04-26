@@ -21,8 +21,6 @@ Show some ❤️ and 🌟 the repo to support the project
 - [Technologies 🛠](#technologies-)
 - [Screenshots](#screenshots)
 - [References 💻](#references-)
-- [Author 📝](#author-)
-- [Connect Me On 🌍](#connect-me-on-)
 - [License 🏆](#license-)
 
 ## Features Of LCMS 🚀
